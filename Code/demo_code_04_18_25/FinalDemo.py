@@ -164,7 +164,7 @@ if __name__ == "__main__":
                                 print(f"Player {player} a total of {total(players_cards)} and ties dealer")
                             else:
                                 print(f"Player {player} has a total of {total(players_cards)} and loses")
-                elif total(dealer_cards) < 21:
+                elif total(dealer_cards) == 21:
                     print(f"Dealer has {dealer_cards} for a Blackjack")
                 else:
                     print(f"Dealer has {dealer_cards} and bust with {total(dealer_cards)}")
